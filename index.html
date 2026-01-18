@@ -403,6 +403,12 @@
         width: 2px;
         background: linear-gradient(to bottom, #02569b, #13b9fd);
       }
+      /* Hide hero phone on mobile */
+      @media (max-width: 768px) {
+        .hero-phone {
+          display: none;
+        }
+      }
     </style>
   </head>
   <body class="bg-dark-bg text-gray-200 aurora-bg">
@@ -542,7 +548,7 @@
     <!-- Hero Section -->
     <section
       id="home"
-      class="min-h-screen flex items-center justify-center pt-20 relative overflow-hidden"
+      class="min-h-[90vh] md:min-h-screen flex items-center justify-center pt-24 md:pt-20 relative overflow-hidden"
     >
       <div class="container mx-auto px-6 z-10">
         <div
@@ -624,7 +630,7 @@
           </div>
 
           <!-- Right Content - Animated Phone/Code Display -->
-          <div class="flex-1 relative">
+          <div class="flex-1 relative hero-phone">
             <div class="relative w-80 h-[500px] mx-auto">
               <!-- Phone Frame -->
               <div
@@ -720,7 +726,7 @@
 
       <!-- Scroll Indicator -->
       <div
-        class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce"
+        class="hidden md:flex absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce"
       >
         <a
           href="#about"
@@ -733,7 +739,7 @@
     </section>
 
     <!-- About Section -->
-    <section id="about" class="py-24 relative">
+    <section id="about" class="py-24 mt-16 md:mt-0 relative">
       <div class="container mx-auto px-6">
         <!-- Section Title -->
         <div class="text-center mb-16">
